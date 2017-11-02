@@ -1,12 +1,12 @@
 ## Edgecoin crowdsale agreement
 The following terms will define the use of the Edgecoin smart contract and the tokens on the decentralized distributed Ethereum blockchain.
 
-**Use and nature of smart contracts and their tokens**
+# Use and nature of smart contracts and their tokens
 An academic smart contract (hereinafter only “smart contract”) is a software that is deployed and will work on the decentralized Ethereum blockchain.
 Edgecoin (hereinafter “token”) was initially developed and deployed by Andromeda Foundation (hereinafter “we” or “us”). The tokens are part of the smart contract and ensure its interaction with the Ethereum blockchain.
 By using smart contracts and their tokens you acknowledge and represent that you have carefully read and accepted this agreement between yourself as the user and our Andromeda Foundation.
 
-**Purpose of the smart contract and tokens**
+### Purpose of the smart contract and tokens
 The tokens will be used to store data such as degrees, certificates and job records on the Ethereum blockchain.
 
 **Liability**
