@@ -4,5 +4,5 @@
 --
 #### Edgecoin: Smart and decentralized education built on Ethereum
 ##### Max Gerdon, Kambiz Djafari
-##### Edgecoin.io
+##### [Edgecoin.io - Hackeducation](https://www.edgecoin.io)
 ###### V0.9 November 2nd, 2017
