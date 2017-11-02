@@ -1,4 +1,4 @@
-****Edgecoin crowdsale agreement****
+## Edgecoin crowdsale agreement
 The following terms will define the use of the Edgecoin smart contract and the tokens on the decentralized distributed Ethereum blockchain.
 
 **Use and nature of smart contracts and their tokens**
